@@ -8,5 +8,6 @@ Páginas públicas que abren los QR y links que genera la app **Luxury Design**.
   cocina (y closet, coffee station, cocina exterior, baño, baño master, laundry o pared / TV) y la mande al taller.
   Lo que manda va cifrado de punta a punta: solo lo abren la app del taller y el navegador del cliente. Esta página
   no lleva precios ni llaves: los precios y la llave pública del taller vienen en el link del QR.
+  También enseña cómo se arma cada mueble y sus piezas (sin medidas de corte), el recorrido y «ver en tu casa».
 - No se edita a mano: se genera desde el repo `Luxury-design` con `npm run viewer`, que escribe la carpeta `site/`,
   y se copia aquí.
